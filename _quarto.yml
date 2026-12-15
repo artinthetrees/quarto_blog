@@ -18,10 +18,6 @@ website:
         href: index.qmd
       - text: "Services"
         href: services.qmd
-      - text: "Software & Tools"
-        href: tools.qmd
-      - text: "About"
-        href: about.qmd
       - text: "Projects"
         href: blog.qmd
       - text: "Publications"
@@ -30,14 +26,13 @@ website:
       - text: "Get in Touch"
         href: contact.qmd
         aria-label: "Contact"
+      - icon: github
+        href: https://github.com/artinthetrees
+      - icon: linkedin
+        href: https://linkedin.com/in/andreatentner
         
   page-footer:
     left: "© 2026 Rooted Data LLC. All rights reserved."
-    right: 
-      - icon: github
-        href: https://github.com/YOUR-USERNAME
-      - icon: linkedin
-        href: https://linkedin.com/in/YOUR-PROFILE
 
 format:
   html:
