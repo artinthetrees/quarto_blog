@@ -10,3 +10,10 @@ git add docs
 git commit -m "Publish site to docs/"
 git push
 ```
+
+if necessary:
+
+```
+git push --force-with-lease origin <branch-name>
+
+```
