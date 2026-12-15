@@ -176,9 +176,26 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="send-a-message" class="level3">
 <h3 class="anchored" data-anchor-id="send-a-message">Send a Message</h3>
-<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfVPXp1vMaw3_XYLecMorRbBKmQ0JRgDzJ89qemZC_QGuoUFA/viewform?embedded=true" width="640" height="685" frameborder="0" marginheight="0" marginwidth="0">
-Loading…
-</iframe>
+<!-- <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfVPXp1vMaw3_XYLecMorRbBKmQ0JRgDzJ89qemZC_QGuoUFA/viewform?embedded=true" width="640" height="685" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe> -->
+<form action="https://api.web3forms.com/submit" method="POST">
+<p><input type="hidden" name="access_key" value="8ff52d39-dcbc-4a93-aa4b-1f45a1454f08"> <!-- Custom Redirect URL (Must be an absolute URL with https://) --></p>
+<!-- url for local testing, must not use environmental var as changing env var terminates preview session -->
+<!-- after running quarto preview replace port number in inline url string below with quarto-assigned preview port -->
+<!-- <input type="hidden" name="redirect" value="http://localhost:7670/thanks.html"> -->
+<!-- url for deployment - use environmental var; use thanks_pr_url to preview on deployed pr branch website, then when ready to merge with main, switch to thanks_prod_url -->
+<!-- replace pr number in url string in _enviroment.local file with github-assigned pr number   -->
+<p><input type="hidden" name="redirect" value="https://rooteddata.org/pr-preview/pr-13/thanks.html"></p>
+<p><label for="name">Full Name</label> <br> <input type="text" id="name" name="name" required=""></p>
+<p><br></p>
+<p><label for="email">Email Address</label> <br> <input type="email" id="email" name="email" required=""></p>
+<p><br></p>
+<label for="message">Message</label> <br>
+<textarea id="message" name="message" required=""></textarea>
+<p><br></p>
+<button type="submit">
+Submit Form
+</button>
+</form>
 
 
 </section>
