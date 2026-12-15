@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-8b72853ef1f02e1c217f220d6703c84a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-90e11a0bc4ef59f9ef0dd793a4bc4eba.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -113,14 +113,6 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Services</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../tools.html"> 
-<span class="menu-text">Software &amp; Tools</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../../about.html"> 
-<span class="menu-text">About</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="../../blog.html"> 
 <span class="menu-text">Projects</span></a>
   </li>  
@@ -133,6 +125,16 @@ ul.task-list li input[type="checkbox"] {
   <li class="nav-item">
     <a class="nav-link" href="../../contact.html"> 
 <span class="menu-text">Get in Touch</span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/artinthetrees"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://linkedin.com/in/andreatentner"> <i class="bi bi-linkedin" role="img">
+</i> 
+<span class="menu-text"></span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -155,11 +157,19 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-title">
 <h1 class="title">Arboreta in the Parks</h1>
   <div class="quarto-categories">
+    <div class="quarto-category">Arboreta in the Parks</div>
     <div class="quarto-category">Python</div>
     <div class="quarto-category">Django</div>
+    <div class="quarto-category">PostgreSQL</div>
+    <div class="quarto-category">PostGIS</div>
     <div class="quarto-category">Javascript</div>
     <div class="quarto-category">React</div>
+    <div class="quarto-category">Leaflet</div>
+    <div class="quarto-category">Docker</div>
+    <div class="quarto-category">Terraform</div>
+    <div class="quarto-category">AWS Cloud Services</div>
     <div class="quarto-category">Trees</div>
+    <div class="quarto-category">Chicago</div>
   </div>
   </div>
 
@@ -188,7 +198,18 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p><img src="arb-in-the-park-screen-cap.png" class="img-fluid" alt="Optional caption describing the image"> This is a blog post…</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="arb-in-the-park-screen-cap.png" class="img-fluid figure-img"></p>
+<figcaption>A screen capture of a map of Independence Park in Chicago where trees in the park are filtered to only display Elm trees</figcaption>
+</figure>
+</div>
+<p>I’ve always loved trees. In the past, I’d tried to use books to identify the trees around me, but found that didn’t work well for me.</p>
+<p>I took the <a href="https://openlands.org/treekeepers-certification-program/">TreeKeeper course</a> in Fall 2020 – fully remote because of COVID. In 2021 I went on my first tree identification walk with Al DeReu. Learning from a person, in-person, helped something click for me. I helped Al with a Ward 1 tree inventory, taking small groups of volunteers out to inventory. I was often the one who knew the most about identification. I loved being to others what Al had been for me – helping them gain confidence in knowing the trees around them. In 2024, fellow TK Lorraine A. and I started hosting a monthly tree walk at Independence Park.</p>
+<p>Some TKs in the NW side chapter are also park stewards, interested in arboretum status for their park. Level 1 arboretums require 25 distinct tree species, and a publicly accessible tree map. Imagine going to your local park, wondering what a tree is, and having a resource that tells you immediately – a bit like an async tree walk!</p>
+<p>TKs already inventory trees using a web application called TreePlotter. However, only Openlands staff and TKs have access.</p>
+<p>I built a publicly accessible web application called <a href="https://app.rooteddata.org">Arboreta in the Parks</a>, using TreePlotter data. A user selects a park. A map zooms in on the park, showing a marker for each tree, with additional tree information displayed on mouseover.</p>
+<p>I am working with TKs John Friedmann (Horner Park) and Raed Mansour (River Park) on improvements and new features, and have big plans for this and other apps that can help people learn about and get involved with stewarding and advocating for the trees in their neighborhood!</p>
 
 
 
@@ -608,20 +629,7 @@ ul.task-list li input[type="checkbox"] {
       &nbsp;
     </div>
     <div class="nav-footer-right">
-      <ul class="footer-items list-unstyled">
-    <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/YOUR-USERNAME">
-      <i class="bi bi-github" role="img">
-</i> 
-    </a>
-  </li>  
-    <li class="nav-item compact">
-    <a class="nav-link" href="https://linkedin.com/in/YOUR-PROFILE">
-      <i class="bi bi-linkedin" role="img">
-</i> 
-    </a>
-  </li>  
-</ul>
+      &nbsp;
     </div>
   </div>
 </footer>
