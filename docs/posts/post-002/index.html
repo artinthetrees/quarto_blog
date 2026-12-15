@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-8b72853ef1f02e1c217f220d6703c84a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-90e11a0bc4ef59f9ef0dd793a4bc4eba.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -81,7 +81,7 @@ ul.task-list li input[type="checkbox"] {
 
 <meta property="og:title" content="Real Feel Food Access – Rooted Data">
 <meta property="og:description" content="Environmental factors like heat and tree shade impact the ability to traverse distances to resources. Integrate this impact into food access/desert maps.">
-<meta property="og:image" content="https://artinthetrees.github.io/quarto_blog/posts/post-002/image1.png">
+<meta property="og:image" content="https://artinthetrees.github.io/quarto_blog/posts/post-002/raw-dist-food-access.png">
 <meta property="og:site_name" content="Rooted Data">
 <meta property="og:locale" content="en_US">
 <meta property="og:image:height" content="510">
@@ -113,14 +113,6 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Services</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../tools.html"> 
-<span class="menu-text">Software &amp; Tools</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../../about.html"> 
-<span class="menu-text">About</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="../../blog.html"> 
 <span class="menu-text">Projects</span></a>
   </li>  
@@ -133,6 +125,16 @@ ul.task-list li input[type="checkbox"] {
   <li class="nav-item">
     <a class="nav-link" href="../../contact.html"> 
 <span class="menu-text">Get in Touch</span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/artinthetrees"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://linkedin.com/in/andreatentner"> <i class="bi bi-linkedin" role="img">
+</i> 
+<span class="menu-text"></span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -155,9 +157,14 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-title">
 <h1 class="title">Real Feel Food Access</h1>
   <div class="quarto-categories">
+    <div class="quarto-category">Real Feel Food Access</div>
     <div class="quarto-category">R</div>
+    <div class="quarto-category">R Markdown</div>
     <div class="quarto-category">Geospatial Analytics</div>
     <div class="quarto-category">Food Access</div>
+    <div class="quarto-category">Survey Data</div>
+    <div class="quarto-category">American Community Survey</div>
+    <div class="quarto-category">PRISM Climate Data</div>
   </div>
   </div>
 
@@ -186,7 +193,19 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p><img src="image1.png" class="img-fluid" alt="Optional caption describing the image"> This is a blog post…</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="raw-and-real-feel-dist-food-access.png" class="img-fluid figure-img"></p>
+<figcaption>Real-feel food access by census tract (Chicago, July 2019)</figcaption>
+</figure>
+</div>
+<p><strong>Background:</strong> Current definitions of food deserts mainly use distance to supermarkets as a proxy for food access. In urban environments, residents rely heavily on active transportation (e.g., walking, biking). Compared to healthy young adults, vulnerable populations, including older adults and individuals with chronic health or disability conditions, are more susceptible to experiencing environmental factors as barriers to moving through the environment via active transportation. Individuals with asthma may have an asthma attack while walking along a road with poor air quality from heavy car traffic; individuals with autism may experience sensory overload from noise and light stimulation walking down that same road; older adults may suffer heat stroke while walking on a road with no tree shade on a hot summer day. All of these may occur while these individuals are traversing what looks like a short distance to get the groceries they need. Current methods likely overestimate food access for these vulnerable populations in many parts of the city.</p>
+<p><strong>Objectives:</strong> In this work, we propose and implement an example of a new approach to mapping food deserts that accounts for environmental barriers experienced by vulnerable populations. We focus on the elevated risk of heat stroke among older adults on a hot summer day in Chicago, identifying temperature, humidity, and heat index as highly impactful environmental variables.</p>
+<p><strong>Hypothesis:</strong> We hypothesize that accounting for environmental barriers posed to older adults by temperature, humidity, and heat index on a hot summer day in Chicago will reveal that de facto access to food is overestimated by standard measures of access for many older adults during times when the city is experiencing hot summer weather.</p>
+<p><strong>Methods:</strong> To implement, we: (1) calculate and map average raw distance to the nearest grocery store per census tract, (2) calculate and map temperature, humidity, and heat index on a typical summer afternoon in Chicago per census tract, (3) propose a simple distance-penalty formula (with a penalty multiplier per measured environmental variable value) for older adults, (4) use measured environmental variable values and the distance-penalty formula to convert raw distance to food source per census tract to ‘Real Feel’ distance for older adults, and (5) map ‘Real Feel’ distance for older adults per census tract.</p>
+<p><strong>Results:</strong> Using one km as a cutoff for ‘walkable’, we find that, of the approximately 340,000 older adults living in Chicago, 150,000 live in census tracts where the average distance to a grocery store is un-walkable even under ideal environmental conditions (i.e., based on raw distance). On a typical hot summer afternoon, non-ideal environmental conditions convert the raw distance to a longer ‘Real Feel’ distance, and an additional 100,000 older adults live in a census tract where the average distance to a grocery store is un-walkable. Many of these additional older adults live on the edges and south side of the city; 60 percent are non-white, 35 percent live alone, and 15 percent have income below poverty.</p>
+<p><strong>Policy Implications:</strong> Adding in de facto environmental barriers to food access allows us to map food access inequities more accurately, identify localized populations where access to food is overestimated in some circumstances, and highlight environmental barriers as critical intervention points that policy makers can address to improve access. Here, we assessed food access for older adults in Chicago. We can also use this approach to assess access to resources and public goods other than food, for other vulnerable populations, in other cities. Interactive tools incorporating this approach — also with increased geographic and temporal resolution — may prove useful for policymakers, and for residents making daily destination and route decisions. We provide an accounting of limitations of the current example implementation and provide some exposition on potential future directions.</p>
+<p>Read more in <a href="../../publications.html#pub-real-feel-2023">the working paper</a>.</p>
 
 
 
@@ -606,20 +625,7 @@ ul.task-list li input[type="checkbox"] {
       &nbsp;
     </div>
     <div class="nav-footer-right">
-      <ul class="footer-items list-unstyled">
-    <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/YOUR-USERNAME">
-      <i class="bi bi-github" role="img">
-</i> 
-    </a>
-  </li>  
-    <li class="nav-item compact">
-    <a class="nav-link" href="https://linkedin.com/in/YOUR-PROFILE">
-      <i class="bi bi-linkedin" role="img">
-</i> 
-    </a>
-  </li>  
-</ul>
+      &nbsp;
     </div>
   </div>
 </footer>
