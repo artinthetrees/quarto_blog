@@ -2,6 +2,18 @@
 
 /*-- scss:rules --*/
 
+[id^="pub-"] {
+    scroll-margin-top: 80px;
+    padding: 0.5rem 0.75rem;
+    border-radius: 4px;
+    transition: background-color 0.4s ease;
+}
+
+[id^="pub-"]:target {
+    background-color: #fff3cd;
+    border-left: 4px solid #ffc107;
+}
+
 /* Brand Color Palette */
 :root {
     --bs-primary: #2c5e3b;
