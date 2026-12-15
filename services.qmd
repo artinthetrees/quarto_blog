@@ -6,7 +6,31 @@ At **Rooted Data**, technical analytical rigor meets deep context awareness. Eve
 
 ## What We Do
 
-### 1. Urban Analytics & Spatial Science
+::: {.services-grid}
+
+::: {.service-card}
+### 🗺️ Mapping & Urban Analytics
+Advanced spatial modeling, GIS analysis, and urban informatics to uncover geographic patterns and inform equitable planning decisions.
+:::
+
+::: {.service-card}
+### 🔒 Data Governance & Sharing
+Building ethical data governance frameworks, data-sharing protocols, and privacy-preserving pipelines for inter-agency collaboration.
+:::
+
+::: {.service-card}
+### 🛠️ Software & Web App Tools
+Custom open-source tools, interactive dashboards, and web applications built to make complex data accessible and actionable.
+:::
+
+::: {.service-card}
+### 🤝 Community Engagement
+Designing participatory data workflows, community-led data collection, and inclusive reporting that center local voices.
+:::
+
+:::
+
+<!-- ### 1. Urban Analytics & Spatial Science
 We combine geospatial analysis with data science to model urban systems, environmental patterns, and demographic shifts.
 * Custom GIS workflows & spatial data pipelines
 * Spatial statistics & predictive land-use modeling
@@ -28,4 +52,4 @@ When off-the-shelf software falls short, we design custom analytical tools and w
 Data should empower communities, not alienate them. We facilitate collaborative research and participatory data design.
 * Participatory mapping & community co-design workshops
 * Accessible data storytelling and public report design
-* Community data literacy training
+* Community data literacy training -->
