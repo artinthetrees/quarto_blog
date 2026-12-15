@@ -7,7 +7,9 @@ title: "Publications & Working Papers"
 
 * Xiong, F., **Tentner, A. R.**, Nandagopal, S., Hiscock, T. W., Huang, P., & Tsung-Megason, S. G. (2026). Heterogeneity of Sonic Hedgehog response dynamics and fate specification in single neural progenitors. Elife, 13, RP96980. [DOI](https://doi.org/10.7554/eLife.96980.3)  |  [PDF](files/papers/hms/shh-response-and-cell-fate-spec-single-cells.pdf){.external target="_blank"}
 
+::: {#pub-heal-data-platform-2025}
 * Larrick, B. M., Schumm, L. P., Shao, M., Barnes, C., Juehne, A., Juvvla, H. P., Kranz, M. B., Lukowski, M., Malson, C., Mazerik, J. N., Meyer, C. G., Qureshi, J., Spaniol, E., **Tentner, A.R.**, VanTol, A., Vassilatos, P., Volk de Garcia, S., Grossman, R. L. (2025). The HEAL Data Platform. arXiv preprint arXiv:2512.17506. [DOI](https://doi.org/10.48550/arXiv.2512.17506)  |  [PDF](files/papers/norc_heal/heal_data_platform.pdf){.external target="_blank"}
+:::
 
 ::: {#pub-real-feel-2023}
 * **Tentner, A. R.** (2023). Integrating Environmental Barriers into Food Desert Maps: Improving measurement of resource access inequities. NORC Working Paper Series WP-2032.02. [PDF](files/papers/norc_realfeelfoodaccess/tentner-integrating-environmental-barriers.pdf){.external target="_blank"} 
