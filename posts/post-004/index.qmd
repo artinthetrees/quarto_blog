@@ -1,0 +1,14 @@
+---
+title: "NIH Helping to End Addiction Long-term (HEAL) Data Ecosystem"
+description: "A hub-and-spoke data system for sharing and discovery of, access to, and computation on data from research studies funded by the NIH Helping to End Addiction Long-term (HEAL) Initiative"
+date: "2021-04-01"
+categories: ["NIH", "NIH Helping to End Addiction Long-term (HEAL)", "Data system", "Data sharing", "Data governance"]
+image: heal-data-ecosystem.png
+featured: true
+---
+
+![Illustration of the HEAL Data Ecosystem, showing the HEAL Data Platform as the central hub for search and discovery of HEAL studies and data, and for combination of and computation on HEAL data to answer novel practical and research questions](heal-data-ecosystem.png)
+
+The NIH Helping to End Addiction Long-term (HEAL) Initiative (2018-ongoing) is a multi-billion dollar initiative of the National Institutes of Health (NIH), funding thousands of research studies in the opioid and pain space, and with the goal of speeding solutions to the opioid crisis.
+
+Read more in [the preprint](../../publications.qmd#pub-heal-data-platform-2025).
