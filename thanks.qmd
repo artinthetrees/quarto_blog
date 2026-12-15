@@ -1,0 +1,12 @@
+---
+title: "Thank You"
+search: false
+toc: false
+include-in-header:
+  text: |
+    <meta name="robots" content="noindex, nofollow">
+---
+
+Thanks for reaching out! Your message has been received, and I'll get back to you soon.
+
+[← Return to Home](index.qmd)
