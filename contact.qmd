@@ -1,0 +1,51 @@
+---
+title: "Get in Touch"
+---
+
+Whether you have a specific project in mind, need technical advisory on data governance, or want to explore potential collaborations, we would love to connect.
+
+
+Feel free to send an email directly to [hello@rooteddata.org](mailto:hello@rooteddata.org), or send a message using the form below. 
+
+
+We are available for remote work & local partnerships. We are located in Chicago - If you're local, we would love to meet you in person! 
+
+---
+
+### Send a Message
+
+<!-- <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfVPXp1vMaw3_XYLecMorRbBKmQ0JRgDzJ89qemZC_QGuoUFA/viewform?embedded=true" width="640" height="685" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe> -->
+
+<form action="https://api.web3forms.com/submit" method="POST">
+  <input type="hidden" name="access_key" value="{{< env WEB3FORMS_ACCESS_KEY >}}">
+  <!-- Custom Redirect URL (Must be an absolute URL with https://) -->
+
+  <!-- url for local testing, must not use environmental var as changing env var terminates preview session -->
+  <!-- after running quarto preview replace port number in inline url string below with quarto-assigned preview port -->
+  <!-- <input type="hidden" name="redirect" value="http://localhost:7670/thanks.html"> -->
+  
+  <!-- url for deployment - use environmental var; use thanks_pr_url to preview on deployed pr branch website, then when ready to merge with main, switch to thanks_prod_url -->
+  <!-- replace pr number in url string in _enviroment.local file with github-assigned pr number   -->
+  <input type="hidden" name="redirect" value="{{< env THANKS_PR_URL >}}">
+  
+  <label for="name">Full Name</label>
+  <br>
+  <input type="text" id="name" name="name" required>
+  
+  <br>
+
+  <label for="email">Email Address</label>
+  <br>
+  <input type="email" id="email" name="email" required>
+  
+  <br>
+
+  <label for="message">Message</label>
+  <br>
+  <textarea id="message" name="message" required></textarea>
+  
+  <br>
+
+  <button type="submit">Submit Form</button>
+</form>
+

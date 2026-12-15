@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Rooted Data</title>
+<link>https://artinthetrees.github.io/quarto_blog/blog.html#category=Javascript</link>
+<atom:link href="https://artinthetrees.github.io/quarto_blog/blog-javascript.xml" rel="self" type="application/rss+xml"/>
+<description></description>
+<generator>quarto-1.10.18</generator>
+<lastBuildDate>Wed, 21 Oct 2026 05:00:00 GMT</lastBuildDate>
+<item>
+  <title>Arboreta in the Parks</title>
+  <link>https://artinthetrees.github.io/quarto_blog/posts/post-003/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://artinthetrees.github.io/quarto_blog/posts/post-003/arb-in-the-park-screen-cap.png" class="img-fluid figure-img"></p>
+<figcaption>A screen capture of a map of Independence Park in Chicago where trees in the park are filtered to only display Elm trees</figcaption>
+</figure>
+</div>
+<p>I’ve always loved trees. In the past, I’d tried to use books to identify the trees around me, but found that didn’t work well for me.</p>
+<p>I took the <a href="https://openlands.org/treekeepers-certification-program/">TreeKeeper course</a> in Fall 2020 – fully remote because of COVID. In 2021 I went on my first tree identification walk with Al DeReu. Learning from a person, in-person, helped something click for me. I helped Al with a Ward 1 tree inventory, taking small groups of volunteers out to inventory. I was often the one who knew the most about identification. I loved being to others what Al had been for me – helping them gain confidence in knowing the trees around them. In 2024, fellow TK Lorraine A. and I started hosting a monthly tree walk at Independence Park.</p>
+<p>Some TKs in the NW side chapter are also park stewards, interested in arboretum status for their park. Level 1 arboretums require 25 distinct tree species, and a publicly accessible tree map. Imagine going to your local park, wondering what a tree is, and having a resource that tells you immediately – a bit like an async tree walk!</p>
+<p>TKs already inventory trees using a web application called TreePlotter. However, only Openlands staff and TKs have access.</p>
+<p>I built a publicly accessible web application called <a href="https://app.rooteddata.org">Arboreta in the Parks</a>, using TreePlotter data. A user selects a park. A map zooms in on the park, showing a marker for each tree, with additional tree information displayed on mouseover.</p>
+<p>I am working with TKs John Friedmann (Horner Park) and Raed Mansour (River Park) on improvements and new features, and have big plans for this and other apps that can help people learn about and get involved with stewarding and advocating for the trees in their neighborhood!</p>
+
+
+
+ ]]></description>
+  <category>Arboreta in the Parks</category>
+  <category>Python</category>
+  <category>Django</category>
+  <category>PostgreSQL</category>
+  <category>PostGIS</category>
+  <category>Javascript</category>
+  <category>React</category>
+  <category>Leaflet</category>
+  <category>Docker</category>
+  <category>Terraform</category>
+  <category>AWS Cloud Services</category>
+  <category>Trees</category>
+  <category>Chicago</category>
+  <guid>https://artinthetrees.github.io/quarto_blog/posts/post-003/</guid>
+  <pubDate>Wed, 21 Oct 2026 05:00:00 GMT</pubDate>
+  <media:content url="https://artinthetrees.github.io/quarto_blog/posts/post-003/arb-in-the-park-screen-cap.png" medium="image" type="image/png" height="87" width="144"/>
+</item>
+</channel>
+</rss>

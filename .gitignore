@@ -1,3 +1,6 @@
 
 /.quarto/
 **/*.quarto_ipynb
+_environment.local
+
+/_*.local
