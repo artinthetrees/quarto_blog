@@ -18,6 +18,15 @@ Whether you have a specific project in mind, need technical advisory on data gov
 
 <form action="https://api.web3forms.com/submit" method="POST">
   <input type="hidden" name="access_key" value="{{< env WEB3FORMS_ACCESS_KEY >}}">
+  <!-- Custom Redirect URL (Must be an absolute URL with https://) -->
+
+  <!-- url for local testing, must not use environmental var as changing env var terminates preview session -->
+  <!-- after running quarto preview replace port number in inline url string below with quarto-assigned preview port -->
+  <!-- <input type="hidden" name="redirect" value="http://localhost:7670/thanks.html"> -->
+  
+  <!-- url for deployment - use environmental var; use thanks_pr_url to preview on deployed pr branch website, then when ready to merge with main, switch to thanks_prod_url -->
+  <!-- replace pr number in url string in _enviroment.local file with github-assigned pr number   -->
+  <input type="hidden" name="redirect" value="{{< env THANKS_PR_URL >}}">
   
   <label for="name">Full Name</label>
   <br>
@@ -36,7 +45,7 @@ Whether you have a specific project in mind, need technical advisory on data gov
   <textarea id="message" name="message" required></textarea>
   
   <br>
-  
+
   <button type="submit">Submit Form</button>
 </form>
 
